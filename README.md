@@ -1,10 +1,19 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Paragraf Logo" width="320">
+  <img src="assets/banner.jpg" alt="Paragraf Banner" width="100%">
 </p>
 
 # Paragraf
 
 Интеллектуальный ассистент для аудита B2B-договоров, поиска скрытых кабальных условий и генерации протоколов разногласий по праву РФ.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-0.110+-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Pydantic-v2-E92063?style=flat&logo=pydantic&logoColor=white" alt="Pydantic">
+  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License">
+</p>
+
+---
 
 ## В чем идея
 
@@ -19,7 +28,7 @@ Paragraf автоматизирует первичную юридическую 
 
 ## Первый шаг
 
-На первом шаге реализована основа: асинхронный веб-сервис на FastAPI со строгими схемами Pydantic V2 для поклаузного микроаудита отдельных пунктов договора.
+Проект создается поэтапно в рамках курса Neoflex. На первом шаге реализована основа: асинхронный веб-сервис на FastAPI со строгими схемами Pydantic V2 для поклаузного микроаудита отдельных пунктов договора.
 
 > **Примечание по разработке:** код пишется полностью вручную без автогенерации («вайбкодинга»). ИИ используется исключительно для поиска критических багов на ревью и генерации визуальных ассетов.
 
