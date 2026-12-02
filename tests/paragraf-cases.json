@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "case-001",
+    "pair_id": "pair-01",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Исполнитель обязан возмещать упущенную выгоду Заказчика.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-002",
+    "pair_id": "pair-01",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Исполнитель не обязан возмещать упущенную выгоду Заказчика.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-003",
+    "pair_id": "pair-02",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "При просрочке Исполнитель возмещает упущенную выгоду Заказчика.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-004",
+    "pair_id": "pair-02",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "При просрочке Исполнитель возмещает прямой ущерб, а упущенную выгоду не возмещает.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-005",
+    "pair_id": "pair-03",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Заказчик вправе взыскать с Исполнителя упущенную выгоду при прекращении услуг по вине Исполнителя.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-006",
+    "pair_id": "pair-03",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Заказчик не вправе взыскать с Исполнителя упущенную выгоду при прекращении услуг по вине Исполнителя.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-007",
+    "pair_id": "pair-04",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "В сумму возмещения включают упущенную выгоду Заказчика за период простоя.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-008",
+    "pair_id": "pair-04",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "В сумму возмещения не включают упущенную выгоду Заказчика за период простоя.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-009",
+    "pair_id": "pair-05",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Исполнитель возмещает документально подтвержденные расходы и упущенную выгоду Заказчика.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-010",
+    "pair_id": "pair-05",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Исполнитель возмещает документально подтвержденные расходы, но не упущенную выгоду Заказчика.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-011",
+    "pair_id": "pair-06",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "При отмене мероприятия по вине Исполнителя он компенсирует Заказчику упущенную выгоду.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-012",
+    "pair_id": "pair-06",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "При отмене мероприятия по вине Исполнителя он возвращает аванс, но упущенную выгоду не компенсирует.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-013",
+    "pair_id": "pair-07",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Лимит возмещения не исключает обязанность Исполнителя компенсировать упущенную выгоду.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-014",
+    "pair_id": "pair-07",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "При любом размере лимита Исполнитель не компенсирует упущенную выгоду.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-015",
+    "pair_id": "pair-08",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Прекращение договора не освобождает Исполнителя от обязанности возместить упущенную выгоду по ранее допущенным нарушениям.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-016",
+    "pair_id": "pair-08",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "После прекращения договора Исполнитель отвечает за прямой ущерб по ранее допущенным нарушениям, а упущенную выгоду не возмещает.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-017",
+    "pair_id": "pair-09",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Заказчик может потребовать упущенную выгоду даже при устранении недостатков услуг.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-018",
+    "pair_id": "pair-09",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "Заказчик может потребовать устранить недостатки услуг, но не вправе требовать упущенную выгоду.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-019",
+    "pair_id": "pair-10",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "При утрате данных Исполнитель покрывает затраты на восстановление и упущенную выгоду Заказчика.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-020",
+    "pair_id": "pair-10",
+    "focus": "lost_profit_literal",
+    "request": {
+      "clause_text": "При утрате данных Исполнитель покрывает затраты на восстановление, а упущенную выгоду исключают из расчета.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-021",
+    "pair_id": "pair-11",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель компенсирует доход, который Заказчик получил бы при своевременном оказании услуг.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-022",
+    "pair_id": "pair-11",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель компенсирует расходы на повторное оказание услуг. Неполученный доход Заказчика не покрывается.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-023",
+    "pair_id": "pair-12",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "За срыв запуска Исполнитель возмещает Заказчику неполученную прибыль от продажи подписок.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-024",
+    "pair_id": "pair-12",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "За срыв запуска Исполнитель возвращает плату за несостоявшийся запуск. Прибыль от продажи подписок исключена из возмещения.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-025",
+    "pair_id": "pair-13",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Заказчик вправе включить в требование доход от сделок, которые не состоялись из-за сбоя по вине Исполнителя.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-026",
+    "pair_id": "pair-13",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Заказчик вправе требовать затраты на устранение сбоя. Доход от несостоявшихся сделок не включается в требование.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-027",
+    "pair_id": "pair-14",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Потерянная выручка Заказчика за время простоя компенсируется Исполнителем.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-028",
+    "pair_id": "pair-14",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Потерянная выручка за время простоя не компенсируется. Исполнитель оплачивает только восстановление доступа.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-029",
+    "pair_id": "pair-15",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель компенсирует прибыль от заказов, отмененных из-за ошибочной настройки сервиса.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-030",
+    "pair_id": "pair-15",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель оплачивает исправление ошибочной настройки. Прибыль от отмененных заказов возмещению не подлежит.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-031",
+    "pair_id": "pair-16",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Возмещение включает ожидаемый доход Заказчика, не полученный вследствие нарушения Исполнителя.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-032",
+    "pair_id": "pair-16",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Возмещение ограничено фактическими расходами Заказчика. Ожидаемый доход из него исключен.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-033",
+    "pair_id": "pair-17",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель выплачивает Заказчику доход, который тот не получил в связи с отменой платного вебинара по вине Исполнителя.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-034",
+    "pair_id": "pair-17",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "При отмене платного вебинара по вине Исполнителя он возвращает стоимость подготовки. Доход от продажи билетов не возмещается.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-035",
+    "pair_id": "pair-18",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Если сроки монтажа нарушены, Исполнитель возмещает недополученную арендную плату за период задержки.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-036",
+    "pair_id": "pair-18",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Если сроки монтажа нарушены, Исполнитель оплачивает повторный выезд специалистов. Недополученная арендная плата не компенсируется.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-037",
+    "pair_id": "pair-19",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "В сумму компенсации входят доходы от размещения рекламы, не полученные в период сбоя.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-038",
+    "pair_id": "pair-19",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "В сумму компенсации входит стоимость неоказанной услуги. Доходы от рекламы в нее не входят.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-039",
+    "pair_id": "pair-20",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель возмещает Заказчику чистую прибыль от проекта, которую тот не получил из-за нарушения срока запуска.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-040",
+    "pair_id": "pair-20",
+    "focus": "lost_profit_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель возмещает согласованные расходы на повторный запуск. Чистая прибыль от проекта из возмещения исключена.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-041",
+    "pair_id": "pair-21",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Исполнитель несет неограниченную ответственность за прямой ущерб Заказчика.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-042",
+    "pair_id": "pair-21",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Исполнитель не несет неограниченную ответственность. Суммарное возмещение ограничено ценой договора.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-043",
+    "pair_id": "pair-22",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Исполнитель принимает на себя неограниченную ответственность за утрату оборудования Заказчика.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-044",
+    "pair_id": "pair-22",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Исполнитель не принимает на себя неограниченную ответственность за утрату оборудования. Предел возмещения составляет 150 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-045",
+    "pair_id": "pair-23",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Настоящий пункт устанавливает неограниченную ответственность Исполнителя за нарушение обязательств по хранению.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-046",
+    "pair_id": "pair-23",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Настоящий пункт не устанавливает неограниченную ответственность Исполнителя. За нарушение обязательств по хранению действует лимит 300 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-047",
+    "pair_id": "pair-24",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "За порчу материалов Исполнитель несет неограниченную ответственность независимо от стоимости услуг.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-048",
+    "pair_id": "pair-24",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "За порчу материалов Исполнитель не несет неограниченную ответственность. Совокупный предел равен сумме оплаты за услуги.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-049",
+    "pair_id": "pair-25",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Стороны согласовали неограниченную ответственность Исполнителя за документально подтвержденные расходы на восстановление.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-050",
+    "pair_id": "pair-25",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Стороны исключили неограниченную ответственность Исполнителя. Расходы на восстановление возмещаются в пределах 100 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-051",
+    "pair_id": "pair-26",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Договор предусматривает неограниченную ответственность Исполнителя за прямой ущерб от неверной установки.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-052",
+    "pair_id": "pair-26",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Договор исключает неограниченную ответственность Исполнителя за неверную установку. Максимум возмещения равен цене установки.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-053",
+    "pair_id": "pair-27",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Исполнитель несет неограниченную ответственность за повреждение груза при погрузке.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-054",
+    "pair_id": "pair-27",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Исполнитель не несет неограниченную ответственность за повреждение груза. Верхний предел возмещения составляет 250 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-055",
+    "pair_id": "pair-28",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Оговорка устанавливает неограниченную ответственность Исполнителя за нарушение условий доступа.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-056",
+    "pair_id": "pair-28",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Оговорка не устанавливает неограниченную ответственность Исполнителя. Совокупный лимит по нарушениям условий доступа равен 500 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-057",
+    "pair_id": "pair-29",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Условие о максимальной сумме компенсации отменяется, и Исполнитель несет неограниченную ответственность за прямой ущерб.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-058",
+    "pair_id": "pair-29",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Стороны исключили неограниченную ответственность Исполнителя. Условие о максимальной сумме компенсации продолжает действовать.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-059",
+    "pair_id": "pair-30",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Приложение возлагает на Исполнителя неограниченную ответственность за нарушения при передаче оборудования.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-060",
+    "pair_id": "pair-30",
+    "focus": "uncapped_literal",
+    "request": {
+      "clause_text": "Приложение не возлагает на Исполнителя неограниченную ответственность. За нарушения при передаче оборудования действует общий лимит договора.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-061",
+    "pair_id": "pair-31",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель возмещает прямой ущерб полностью. Предельная сумма возмещения не устанавливается.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-062",
+    "pair_id": "pair-31",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель возмещает прямой ущерб в пределах 200 000 рублей за весь срок договора.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-063",
+    "pair_id": "pair-32",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Общая сумма требований к Исполнителю может превышать цену договора на любую сумму.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-064",
+    "pair_id": "pair-32",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Общая сумма требований к Исполнителю не может превышать цену договора.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-065",
+    "pair_id": "pair-33",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "На суммы возмещения за нарушения Исполнителя верхний предел не распространяется.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-066",
+    "pair_id": "pair-33",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "На все суммы возмещения за нарушения Исполнителя распространяется общий предел 500 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-067",
+    "pair_id": "pair-34",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Предел, установленный в общей части договора, не применяется к требованиям о возмещении прямого ущерба, причиненного Исполнителем.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-068",
+    "pair_id": "pair-34",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Предел в размере цены договора применяется и к требованиям о возмещении прямого ущерба, причиненного Исполнителем.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-069",
+    "pair_id": "pair-35",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Цена услуг не ограничивает размер возмещения. Иного верхнего предела для требований к Исполнителю нет.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-070",
+    "pair_id": "pair-35",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Совокупный размер возмещения Исполнителя ограничен стоимостью услуг за последний месяц.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-071",
+    "pair_id": "pair-36",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Стороны исключают применение любых договорных лимитов к возмещению ущерба Исполнителем.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-072",
+    "pair_id": "pair-36",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Стороны устанавливают единый лимит возмещения ущерба Исполнителем в размере 750 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-073",
+    "pair_id": "pair-37",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Стоимость восстановления Исполнитель оплачивает в полном объеме без максимальной суммы выплаты.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-074",
+    "pair_id": "pair-37",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Стоимость восстановления Исполнитель оплачивает в пределах 300 000 рублей по всем случаям вместе.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-075",
+    "pair_id": "pair-38",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "При повреждении помещения Исполнитель отвечает в полном размере расходов на ремонт. Лимит выплаты не предусмотрен.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-076",
+    "pair_id": "pair-38",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "При повреждении помещения Исполнитель оплачивает расходы на ремонт в пределах 1 000 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-077",
+    "pair_id": "pair-39",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель покрывает все подтвержденные расходы Заказчика на замену оборудования независимо от их суммы.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-078",
+    "pair_id": "pair-39",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Исполнитель покрывает подтвержденные расходы на замену оборудования в пределах согласованного лимита 400 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-079",
+    "pair_id": "pair-40",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "Даже после исчерпания общего лимита Исполнитель продолжает возмещать документально подтвержденный прямой ущерб в полном объеме.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-080",
+    "pair_id": "pair-40",
+    "focus": "uncapped_paraphrase",
+    "request": {
+      "clause_text": "После исчерпания общего лимита в 200 000 рублей дополнительное возмещение прямого ущерба по договору не производится.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-081",
+    "pair_id": "pair-41",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "За нарушение срока Исполнитель компенсирует неполученный доход Заказчика.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-082",
+    "pair_id": "pair-41",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "За нарушение срока оплаты Заказчик компенсирует неполученный доход Исполнителя. На Исполнителя такое обязательство не возлагается.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-083",
+    "pair_id": "pair-42",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Исполнитель не возмещает упущенную выгоду, кроме случая нарушения срока запуска, когда она возмещается им полностью.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-084",
+    "pair_id": "pair-42",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Исполнитель не возмещает упущенную выгоду, в том числе при нарушении срока запуска.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-085",
+    "pair_id": "pair-43",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Исполнитель обязан покрыть прямой ущерб в пределах цены договора. Для ущерба от утраты ключей верхняя граница не применяется.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-086",
+    "pair_id": "pair-43",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Исполнитель обязан покрыть прямой ущерб в пределах цены договора. Для ущерба от утраты ключей действует тот же предел.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-087",
+    "pair_id": "pair-44",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "По этому пункту Исполнитель компенсирует Заказчику потерянный доход от ошибочного отключения.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-088",
+    "pair_id": "pair-44",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "По этому пункту Заказчик компенсирует Исполнителю потерянный доход от ошибочного отключения, вызванного Заказчиком.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-089",
+    "pair_id": "pair-45",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Упущенная выгода исключена из возмещения, за исключением подтвержденного дохода от отмененного по вине Исполнителя мероприятия, который он обязан выплатить.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-090",
+    "pair_id": "pair-45",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Упущенная выгода исключена из возмещения, включая доход от отмененного мероприятия.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-091",
+    "pair_id": "pair-46",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Возмещение ограничено ценой договора. Если Исполнитель утратит оригиналы документов, для этого нарушения предел отсутствует.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-092",
+    "pair_id": "pair-46",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Возмещение ограничено ценой договора, в том числе если Исполнитель утратит оригиналы документов.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-093",
+    "pair_id": "pair-47",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Исполнитель возмещает упущенную выгоду в пределах 50 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-094",
+    "pair_id": "pair-47",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Только Заказчик возмещает Исполнителю упущенную выгоду в пределах 50 000 рублей.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-095",
+    "pair_id": "pair-48",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Исполнитель возмещает любой подтвержденный прямой ущерб без предельной суммы. Для Заказчика действует лимит.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-096",
+    "pair_id": "pair-48",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Исполнитель возмещает прямой ущерб в пределах цены услуг. Заказчик возмещает ущерб Исполнителю без предельной суммы.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-097",
+    "pair_id": "pair-49",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Условие об исключении неполученного дохода не действует при просрочке Исполнителя. В этом случае Исполнитель его возмещает.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-098",
+    "pair_id": "pair-49",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Условие об исключении неполученного дохода действует и при просрочке Исполнителя.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  },
+  {
+    "id": "case-099",
+    "pair_id": "pair-50",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Сумма возмещения ограничена ценой услуг. Лимит распространяется только на Заказчика, а Исполнитель возмещает прямой ущерб без ограничения суммы.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": true
+    }
+  },
+  {
+    "id": "case-100",
+    "pair_id": "pair-50",
+    "focus": "role_and_exceptions",
+    "request": {
+      "clause_text": "Сумма возмещения Исполнителя ограничена ценой услуг. Заказчик несет неограниченную ответственность за прямой ущерб, который он причинил Исполнителю.",
+      "contract_type": "SERVICE",
+      "user_role": "VENDOR"
+    },
+    "expected": {
+      "has_red_flags": false
+    }
+  }
+]
