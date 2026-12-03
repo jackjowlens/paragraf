@@ -1,4 +1,5 @@
 import csv
+import time
 import json
 import pandas as pd
 from pathlib import Path
@@ -9,8 +10,8 @@ from urllib.request import Request, urlopen
 HERE = Path(__file__).resolve().parent
 CASES_PATH = HERE / "paragraf-cases.json"
 OUTPUT_PATH = HERE / "paragraf-results.csv"
-API_URL = "http://127.0.0.1:8000/api/v1/clause"
-LIMIT = 2
+API_URL = "http://127.0.0.1:8001/api/v1/clause"
+LIMIT = None #стоит указать, опенроутер ограничивает запросы
 
 
 def load_cases(path):
@@ -65,10 +66,11 @@ def main():
         try:
             result = call_api(API_URL, request_data)
         except (URLError, TimeoutError) as error:
-            raise SystemExit(
-                f"Не удалось выполнить {case['id']}. Проверь адрес и запуск API: {error}"
-            ) from error
+            result = {"http_status": None, "error": str(error)}
+
         rows.append((request_data, result))
+        print(case["id"], result["http_status"], result.get("error", ""))
+
 
     write_results(OUTPUT_PATH, rows)
     print(f"Записано строк: {len(rows)}. Файл: {OUTPUT_PATH}")
